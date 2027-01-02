@@ -47,7 +47,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "adm-zip": "^0.6.1",
+    "adm-zip": "^0.7.2",
     "jomini": "^0.10.0",
     "zod": "^4.6.7"
   },
